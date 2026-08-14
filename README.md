@@ -134,10 +134,15 @@ flowchart LR
 
 ## Repository documentation
 
+**Coding agents should read these before implementing features:**
+
 - [System architecture](docs/ARCHITECTURE.md)
 - [System flows](docs/FLOWS.md)
 - [Theme and UI schema](docs/THEME_SCHEMA.md)
 - [Implementation roadmap / Codex guide](docs/IMPLEMENTATION_PLAN.md)
+- [Technical references / required reading for Codex](docs/REFERENCES.md)
+
+`docs/REFERENCES.md` maps each implementation phase to the relevant official Espressif, LVGL, Konva, Next.js, Web Serial and other upstream documentation. Prefer current primary documentation over old examples or remembered APIs.
 
 ## First MVP
 
